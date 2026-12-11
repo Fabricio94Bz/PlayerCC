@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termos de Uso — Player CC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f8f9fb;
+            --surface: #ffffff;
+            --text: #1a1d28;
+            --text-secondary: #5a5f72;
+            --border: #e3e6f0;
+            --accent: #e6be22;          /* amarelo do Player CC */
+            --accent-text: #8a6d00;     /* amarelo escuro, legível sobre branco */
+            --muted: #f0f2f7;
+            --warn: #e6be22;
+            --warn-bg: #fffbea;
+            --shadow-sm: 0 1px 2px rgba(0,0,0,.04);
+            --shadow-md: 0 4px 12px rgba(0,0,0,.06);
+            --radius: 12px;
+            --radius-sm: 8px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ── Header ─────────────────────── */
+        .header {
+            background: linear-gradient(135deg, #0b0b0c 0%, #222226 100%);
+            padding: 56px 24px 48px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255,255,255,.06);
+        }
+        .header h1 {
+            color: #fff;
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 8px;
+        }
+        .header .badge {
+            display: inline-block;
+            background: rgba(230,190,34,.18);
+            color: #ffe28a;
+            font-size: .8125rem;
+            font-weight: 500;
+            padding: 4px 14px;
+            border-radius: 100px;
+            letter-spacing: 0.02em;
+        }
+        .header .update {
+            color: rgba(255,255,255,.5);
+            font-size: .8125rem;
+            margin-top: 12px;
+        }
+
+        /* ── Layout ─────────────────────── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        /* ── Toc ────────────────────────── */
+        .toc {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px 32px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow-sm);
+        }
+        .toc h2 {
+            font-size: .8125rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+        .toc ol {
+            list-style: none;
+            counter-reset: toc;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px 24px;
+        }
+        .toc ol li { counter-increment: toc; }
+        .toc ol li a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: .875rem;
+            transition: color .15s;
+        }
+        .toc ol li a::before {
+            content: counter(toc) ". ";
+            font-weight: 600;
+            color: var(--accent-text);
+        }
+        .toc ol li a:hover { color: var(--text); }
+
+        @media (max-width: 600px) {
+            .toc ol { grid-template-columns: 1fr; }
+            .header h1 { font-size: 1.45rem; }
+        }
+
+        /* ── Sections ───────────────────── */
+        section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px 36px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+        }
+        section h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        section h2 .num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px; height: 32px;
+            background: var(--accent);
+            color: #1a1400;
+            border-radius: var(--radius-sm);
+            font-size: .8125rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        section h3 {
+            font-size: .9375rem;
+            font-weight: 600;
+            color: var(--text);
+            margin: 20px 0 8px;
+        }
+        section p, section li {
+            color: var(--text-secondary);
+            font-size: .9375rem;
+        }
+        section p { margin-bottom: 12px; }
+        section p:last-child { margin-bottom: 0; }
+        section ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+        section ul li { margin-bottom: 6px; }
+        section a { color: var(--accent-text); }
+
+        .warning-box {
+            background: var(--warn-bg);
+            border-left: 3px solid var(--warn);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            padding: 14px 18px;
+            margin: 16px 0;
+            font-size: .875rem;
+            color: #5c4a1f;
+        }
+
+        /* ── Footer ─────────────────────── */
+        .footer {
+            text-align: center;
+            padding: 32px 24px;
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: .8125rem;
+        }
+        .footer a {
+            color: var(--accent-text);
+            text-decoration: none;
+        }
+        .footer a:hover { text-decoration: underline; }
+
+        /* ── Smooth scroll ──────────────── */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Termos de Uso</h1>
+    <span class="badge"><strong>Player CC</strong></span>
+    <p class="update">Última atualização: 11 de dezembro de 2026</p>
+</div>
+
+<div class="container">
+
+    <nav class="toc">
+        <h2>Índice</h2>
+        <ol>
+            <li><a href="#s1">Aceitação</a></li>
+            <li><a href="#s2">Elegibilidade</a></li>
+            <li><a href="#s3">Natureza do serviço</a></li>
+            <li><a href="#s4">Licença de uso</a></li>
+            <li><a href="#s5">Conteúdo e legendas</a></li>
+            <li><a href="#s6">Serviços integrados</a></li>
+            <li><a href="#s7">Permissões e funcionalidades</a></li>
+            <li><a href="#s8">Propriedade intelectual</a></li>
+            <li><a href="#s9">Conduta do usuário</a></li>
+            <li><a href="#s10">Privacidade</a></li>
+            <li><a href="#s11">Limitação de responsabilidade</a></li>
+            <li><a href="#s12">Isenção de garantias</a></li>
+            <li><a href="#s13">Indenização</a></li>
+            <li><a href="#s14">Rescisão</a></li>
+            <li><a href="#s15">Alterações nos termos</a></li>
+            <li><a href="#s16">Legislação e foro</a></li>
+            <li><a href="#s17">Disposições gerais</a></li>
+            <li><a href="#s18">Contato</a></li>
+        </ol>
+    </nav>
+
+    <!-- 1 -->
+    <section id="s1">
+        <h2><span class="num">1</span> Aceitação</h2>
+        <p>Ao instalar, acessar ou utilizar o aplicativo <strong>Player CC</strong>, você declara ter lido, compreendido e concordado com estes Termos de Uso de forma integral e vinculante. Se você não concorda com qualquer disposição aqui contida, deve abster-se de usar o aplicativo e desinstalá-lo.</p>
+        <p>Estes Termos constituem um acordo legal entre você ("Usuário") e a <strong>FsB</strong> ("Empresa", "nós"), regendo todo e qualquer uso do aplicativo <strong>Player CC</strong>.</p>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+        <h2><span class="num">2</span> Elegibilidade</h2>
+        <p>Ao utilizar o <strong>Player CC</strong>, você declara e garante que:</p>
+        <ul>
+            <li>Possui capacidade jurídica para consentir com estes Termos ou utiliza o app com a autorização de seus pais ou responsáveis</li>
+            <li>Utilizará o aplicativo exclusivamente para fins lícitos e em conformidade com estes Termos</li>
+            <li>Ao configurar uma conta do OpenSubtitles, fornecerá credenciais próprias e verdadeiras</li>
+        </ul>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+        <h2><span class="num">3</span> Natureza do serviço</h2>
+        <p>O <strong>Player CC</strong> é <strong>exclusivamente um player de mídia</strong>: uma ferramenta de software que reproduz arquivos de vídeo já armazenados no aparelho do usuário, com recursos de legenda. Especificamente:</p>
+        <ul>
+            <li>Não hospedamos, produzimos, transmitimos ou disponibilizamos qualquer conteúdo audiovisual</li>
+            <li>Não fornecemos vídeos, links ou listas de conteúdo</li>
+            <li>Não mantemos servidores de streaming nem servidores de legendas próprios</li>
+            <li>O aplicativo não inclui conteúdo pré-carregado: todo vídeo reproduzido é fornecido pelo próprio usuário</li>
+        </ul>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+        <h2><span class="num">4</span> Licença de uso</h2>
+        <p>Concedemos a você uma licença limitada, não exclusiva, intransferível e revogável para instalar e utilizar o <strong>Player CC</strong> em seus dispositivos pessoais, exclusivamente para uso pessoal e não comercial.</p>
+        <p>São expressamente <strong>proibidos</strong>:</p>
+        <ul>
+            <li>Copiar, modificar, adaptar, traduzir ou criar obras derivadas do aplicativo</li>
+            <li>Distribuir, vender, alugar, sublicenciar ou transferir o aplicativo a terceiros</li>
+            <li>Realizar engenharia reversa, descompilar ou extrair o código-fonte</li>
+            <li>Remover, alterar ou ocultar avisos de propriedade intelectual</li>
+            <li>Utilizar o aplicativo para fins ilícitos ou não autorizados</li>
+            <li>Contornar, desativar ou violar quaisquer proteções técnicas ou mecanismos de segurança</li>
+        </ul>
+    </section>
+
+    <!-- 5 -->
+    <section id="s5">
+        <h2><span class="num">5</span> Conteúdo e legendas</h2>
+
+        <h3>5.1 Responsabilidade exclusiva do usuário</h3>
+        <p>Todos os vídeos e arquivos de legenda reproduzidos pelo <strong>Player CC</strong> são fornecidos por você. Você é o único responsável por:</p>
+        <ul>
+            <li>Garantir que possui os direitos legais necessários para reproduzir os vídeos e usar as legendas</li>
+            <li>Verificar a conformidade do conteúdo com as leis de direitos autorais do seu país</li>
+            <li>Proteger suas credenciais do OpenSubtitles e manter sua confidencialidade</li>
+        </ul>
+
+        <h3>5.2 Legendas de terceiros</h3>
+        <p>As legendas online são enviadas por usuários do OpenSubtitles e fornecidas por esse serviço. Não nos responsabilizamos por sua precisão, sincronização, qualidade, disponibilidade ou legalidade. Os downloads estão sujeitos aos limites e às regras da sua conta no OpenSubtitles.</p>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+        <h2><span class="num">6</span> Serviços integrados</h2>
+        <p>O <strong>Player CC</strong> integra o seguinte serviço de terceiros, regido por seus próprios termos e políticas:</p>
+        <ul>
+            <li><strong>OpenSubtitles:</strong> busca e download de legendas online, utilizado somente quando configurado pelo usuário. Sujeito aos termos do OpenSubtitles disponíveis em opensubtitles.com</li>
+        </ul>
+        <p>Não nos responsabilizamos pela disponibilidade, funcionamento ou conteúdo desse serviço.</p>
+    </section>
+
+    <!-- 7 -->
+    <section id="s7">
+        <h2><span class="num">7</span> Permissões e funcionalidades</h2>
+
+        <h3>7.1 Reprodução de arquivos locais</h3>
+        <p>O aplicativo solicita acesso aos vídeos do aparelho com a finalidade exclusiva de listagem, reprodução e exibição de miniaturas, e pode ler arquivos de legenda armazenados junto aos vídeos.</p>
+
+        <div class="warning-box">
+            <strong>Garantia expressa:</strong> o <strong>Player CC</strong> NÃO copia, envia, faz upload, compartilha ou transfere arquivos de vídeo do seu dispositivo para qualquer servidor externo. Todo o acesso a arquivos locais opera exclusivamente dentro do dispositivo.
+        </div>
+
+        <h3>7.2 Outras permissões</h3>
+        <ul>
+            <li><strong>Internet e acesso à rede:</strong> busca e download de legendas no OpenSubtitles</li>
+            <li><strong>Vibração:</strong> resposta tátil nos gestos do player</li>
+        </ul>
+    </section>
+
+    <!-- 8 -->
+    <section id="s8">
+        <h2><span class="num">8</span> Propriedade intelectual</h2>
+        <p>O <strong>Player CC</strong>, incluindo código-fonte, design de interface, logotipos, ícones, textos, gráficos e demais elementos que o compõem, é propriedade exclusiva da <strong>FsB</strong>, protegido pelas leis brasileiras e tratados internacionais de direitos autorais, marcas e propriedade intelectual.</p>
+        <p>Nenhuma disposição destes Termos concede a você qualquer direito além da licença limitada descrita na Seção 4. Todos os direitos não expressamente concedidos são reservados.</p>
+        <p>Marcas de terceiros (Google, Android, OpenSubtitles) pertencem aos seus respectivos titulares.</p>
+    </section>
+
+    <!-- 9 -->
+    <section id="s9">
+        <h2><span class="num">9</span> Conduta do usuário</h2>
+        <p>Você concorda em não utilizar o <strong>Player CC</strong> para:</p>
+        <ul>
+            <li>Violar leis, regulamentos ou decisões judiciais aplicáveis</li>
+            <li>Infringir direitos de propriedade intelectual de terceiros</li>
+            <li>Reproduzir ou distribuir material ilícito ou que viole direitos de terceiros</li>
+            <li>Fazer uso abusivo ou automatizado do OpenSubtitles por meio do aplicativo</li>
+            <li>Interferir ou interromper o funcionamento do aplicativo ou de serviços conectados</li>
+        </ul>
+    </section>
+
+    <!-- 10 -->
+    <section id="s10">
+        <h2><span class="num">10</span> Privacidade</h2>
+        <p>O uso do <strong>Player CC</strong> também é regido pela nossa <a href="playercc_pp.html">Política de Privacidade</a>, que detalha como seus dados são tratados. Ao utilizar o aplicativo, você consente com as práticas descritas naquela política.</p>
+    </section>
+
+    <!-- 11 -->
+    <section id="s11">
+        <h2><span class="num">11</span> Limitação de responsabilidade</h2>
+        <p>Na máxima extensão permitida pela lei, a <strong>FsB</strong> e seus administradores, sócios, empregados e agentes <strong>não serão responsáveis</strong> por:</p>
+        <ul>
+            <li>Danos indiretos, incidentais, especiais, consequenciais, punitivos ou exemplares</li>
+            <li>Perda de dados, incluindo progresso de reprodução, preferências ou legendas baixadas</li>
+            <li>Danos decorrentes de vídeos ou legendas fornecidos pelo usuário ou por terceiros</li>
+            <li>Indisponibilidade, falhas ou interrupções do aplicativo ou do OpenSubtitles</li>
+        </ul>
+        <p>A responsabilidade total da <strong>FsB</strong> por quaisquer reclamações relacionadas ao aplicativo fica limitada ao maior dos seguintes valores: o valor efetivamente pago por você pelo aplicativo ou R$ 100,00 (cem reais).</p>
+    </section>
+
+    <!-- 12 -->
+    <section id="s12">
+        <h2><span class="num">12</span> Isenção de garantias</h2>
+        <p>O APLICATIVO É FORNECIDO "COMO ESTÁ" E "CONFORME DISPONÍVEL", SEM GARANTIAS DE QUALQUER NATUREZA, EXPRESSAS OU IMPLÍCITAS, INCLUINDO, MAS NÃO SE LIMITANDO A, GARANTIAS DE COMERCIABILIDADE, ADEQUAÇÃO A UM FIM ESPECÍFICO, NÃO VIOLAÇÃO E AUSÊNCIA DE DEFEITOS.</p>
+        <p>Não garantimos que:</p>
+        <ul>
+            <li>O aplicativo funcionará de forma ininterrupta, segura ou livre de erros</li>
+            <li>Defeitos serão corrigidos</li>
+            <li>Todos os formatos de vídeo, áudio ou legenda serão reproduzidos, pois isso depende dos decodificadores do aparelho</li>
+            <li>O aplicativo é compatível com todos os dispositivos ou versões do Android</li>
+        </ul>
+    </section>
+
+    <!-- 13 -->
+    <section id="s13">
+        <h2><span class="num">13</span> Indenização</h2>
+        <p>Você concorda em indenizar, defender e isentar a <strong>FsB</strong>, seus administradores, sócios, empregados, agentes e licenciadores de e contra quaisquer reclamações, danos, perdas, responsabilidades, custos e despesas (incluindo honorários advocatícios) decorrentes de:</p>
+        <ul>
+            <li>Seu uso do aplicativo</li>
+            <li>Violação destes Termos</li>
+            <li>Infração de leis ou direitos de terceiros</li>
+            <li>Conteúdo que você reproduz por meio do aplicativo</li>
+        </ul>
+    </section>
+
+    <!-- 14 -->
+    <section id="s14">
+        <h2><span class="num">14</span> Rescisão</h2>
+        <p>Estes Termos vigoram por prazo indeterminado enquanto você utilizar o aplicativo.</p>
+        <p><strong>Pela Empresa:</strong> podemos descontinuar o aplicativo ou suas funcionalidades a qualquer momento, inclusive em caso de violação destes Termos, requisição de autoridade competente ou problemas técnicos ou de segurança.</p>
+        <p><strong>Pelo Usuário:</strong> você pode rescindir estes Termos a qualquer momento desinstalando o aplicativo e removendo todos os dados associados.</p>
+    </section>
+
+    <!-- 15 -->
+    <section id="s15">
+        <h2><span class="num">15</span> Alterações nos termos</h2>
+        <p>Reservamo-nos o direito de modificar estes Termos a qualquer momento. As alterações entrarão em vigor na data de sua publicação. O uso continuado do aplicativo após a publicação de alterações constitui aceitação tácita dos novos Termos. Recomendamos a revisão periódica desta página.</p>
+    </section>
+
+    <!-- 16 -->
+    <section id="s16">
+        <h2><span class="num">16</span> Legislação e foro</h2>
+        <p>Estes Termos são regidos pelas leis da República Federativa do Brasil.</p>
+        <p>Quaisquer litígios decorrentes destes Termos serão submetidos à jurisdição exclusiva do Foro da Comarca de Curitiba, Estado do Paraná, Brasil, com renúncia a qualquer outro foro, por mais privilegiado que seja.</p>
+    </section>
+
+    <!-- 17 -->
+    <section id="s17">
+        <h2><span class="num">17</span> Disposições gerais</h2>
+
+        <h3>17.1 Divisibilidade</h3>
+        <p>Se qualquer disposição destes Termos for considerada inválida ou inexequível, as demais disposições permanecerão em pleno vigor e efeito.</p>
+
+        <h3>17.2 Não renúncia</h3>
+        <p>A omissão ou tolerância no exercício de qualquer direito ou disposição destes Termos não constitui renúncia, novação ou precedente.</p>
+
+        <h3>17.3 Acordo integral</h3>
+        <p>Estes Termos, juntamente com a Política de Privacidade, constituem o acordo integral entre você e a <strong>FsB</strong> em relação ao objeto aqui tratado, substituindo todos os entendimentos e acordos anteriores.</p>
+
+        <h3>17.4 Cessão</h3>
+        <p>Você não poderá ceder ou transferir seus direitos ou obrigações decorrentes destes Termos sem consentimento prévio por escrito da <strong>FsB</strong>. A Empresa poderá ceder estes Termos livremente, inclusive para afiliadas ou em caso de reorganização societária.</p>
+    </section>
+
+    <!-- 18 -->
+    <section id="s18">
+        <h2><span class="num">18</span> Contato</h2>
+        <p>Dúvidas sobre estes Termos, notificações de direitos autorais ou outras solicitações devem ser enviadas para:</p>
+        <p style="font-size:1.05rem;margin-top:8px;">
+            <strong>E-mail:</strong> <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a>
+        </p>
+    </section>
+</div>
+
+<div class="footer">
+    <p><strong>Player CC</strong> &copy; 2026 — <strong>FsB</strong> &middot; <a href="playercc_pp.html">Política de Privacidade</a> &middot; <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a></p>
+</div>
+
+</body>
+</html>

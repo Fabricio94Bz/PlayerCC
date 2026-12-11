@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade — Player CC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f8f9fb;
+            --surface: #ffffff;
+            --text: #1a1d28;
+            --text-secondary: #5a5f72;
+            --border: #e3e6f0;
+            --accent: #e6be22;          /* amarelo do Player CC */
+            --accent-text: #8a6d00;     /* amarelo escuro, legível sobre branco */
+            --muted: #f0f2f7;
+            --shadow-sm: 0 1px 2px rgba(0,0,0,.04);
+            --shadow-md: 0 4px 12px rgba(0,0,0,.06);
+            --radius: 12px;
+            --radius-sm: 8px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ── Header ─────────────────────── */
+        .header {
+            background: linear-gradient(135deg, #0b0b0c 0%, #222226 100%);
+            padding: 56px 24px 48px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255,255,255,.06);
+        }
+        .header h1 {
+            color: #fff;
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 8px;
+        }
+        .header .badge {
+            display: inline-block;
+            background: rgba(230,190,34,.18);
+            color: #ffe28a;
+            font-size: .8125rem;
+            font-weight: 500;
+            padding: 4px 14px;
+            border-radius: 100px;
+            letter-spacing: 0.02em;
+        }
+        .header .update {
+            color: rgba(255,255,255,.5);
+            font-size: .8125rem;
+            margin-top: 12px;
+        }
+
+        /* ── Layout ─────────────────────── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        /* ── Toc ────────────────────────── */
+        .toc {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px 32px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow-sm);
+        }
+        .toc h2 {
+            font-size: .8125rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+        .toc ol {
+            list-style: none;
+            counter-reset: toc;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px 24px;
+        }
+        .toc ol li { counter-increment: toc; }
+        .toc ol li a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: .875rem;
+            transition: color .15s;
+        }
+        .toc ol li a::before {
+            content: counter(toc) ". ";
+            font-weight: 600;
+            color: var(--accent-text);
+        }
+        .toc ol li a:hover { color: var(--accent-text); }
+
+        @media (max-width: 600px) {
+            .toc ol { grid-template-columns: 1fr; }
+            .header h1 { font-size: 1.45rem; }
+        }
+
+        /* ── Sections ───────────────────── */
+        section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px 36px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+        }
+        section h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        section h2 .num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px; height: 32px;
+            background: var(--accent);
+            color: #1a1400;
+            border-radius: var(--radius-sm);
+            font-size: .8125rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        section p, section li {
+            color: var(--text-secondary);
+            font-size: .9375rem;
+        }
+        section p { margin-bottom: 12px; }
+        section p:last-child { margin-bottom: 0; }
+        section ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+        section ul li { margin-bottom: 6px; }
+        section a { color: var(--accent-text); }
+
+        .highlight-box {
+            background: #fffbea;
+            border-left: 3px solid var(--accent);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            padding: 14px 18px;
+            margin: 16px 0;
+            font-size: .875rem;
+            color: #5c4a1f;
+        }
+
+        /* ── Footer ─────────────────────── */
+        .footer {
+            text-align: center;
+            padding: 32px 24px;
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: .8125rem;
+        }
+        .footer a {
+            color: var(--accent-text);
+            text-decoration: none;
+        }
+        .footer a:hover { text-decoration: underline; }
+
+        /* ── Smooth scroll ──────────────── */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Política de Privacidade</h1>
+    <span class="badge"><strong>Player CC</strong></span>
+    <p class="update">Última atualização: 11 de dezembro de 2026</p>
+</div>
+
+<div class="container">
+
+    <nav class="toc">
+        <h2>Índice</h2>
+        <ol>
+            <li><a href="#s1">Informações tratadas</a></li>
+            <li><a href="#s2">Legendas online (OpenSubtitles)</a></li>
+            <li><a href="#s3">Armazenamento de dados</a></li>
+            <li><a href="#s4">Compartilhamento</a></li>
+            <li><a href="#s5">Permissões do aplicativo</a></li>
+            <li><a href="#s6">Segurança</a></li>
+            <li><a href="#s7">Direitos do titular (LGPD)</a></li>
+            <li><a href="#s8">Retenção e exclusão</a></li>
+            <li><a href="#s9">Privacidade de crianças</a></li>
+            <li><a href="#s10">Transferência internacional</a></li>
+            <li><a href="#s11">Alterações nesta política</a></li>
+            <li><a href="#s12">Contato</a></li>
+        </ol>
+    </nav>
+
+    <!-- 1 -->
+    <section id="s1">
+        <h2><span class="num">1</span> Informações tratadas</h2>
+
+        <p>O <strong>Player CC</strong> é um reprodutor de vídeos locais. Ele <strong>não exige cadastro</strong>, <strong>não exibe anúncios</strong> e <strong>não usa ferramentas de análise ou rastreamento</strong>.</p>
+
+        <p><strong>Fornecidas ativamente por você (opcional):</strong></p>
+        <ul>
+            <li>Chave de API, usuário e senha da sua conta no OpenSubtitles, apenas se você quiser buscar e baixar legendas online</li>
+            <li>Termos digitados na busca de legendas</li>
+            <li>Arquivos de legenda e fontes que você importa para o app</li>
+        </ul>
+
+        <p><strong>Geradas pelo uso do app, no próprio aparelho:</strong></p>
+        <ul>
+            <li>Posição de reprodução (onde você parou em cada vídeo)</li>
+            <li>Escolhas por vídeo: faixa de áudio, legenda principal e segundo idioma, atraso e velocidade da legenda</li>
+            <li>Legendas baixadas do OpenSubtitles</li>
+            <li>Preferências do player, da lista de vídeos e da aparência das legendas</li>
+            <li>Miniaturas dos vídeos, para carregamento rápido da lista</li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Importante:</strong> o <strong>Player CC</strong> não envia, copia nem faz upload dos seus vídeos. Toda a leitura de arquivos acontece somente no seu aparelho.
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+        <h2><span class="num">2</span> Legendas online (OpenSubtitles)</h2>
+        <p>A busca de legendas online é feita pelo serviço <strong>OpenSubtitles</strong> (opensubtitles.com) e só acontece quando você a utiliza. Nesse momento, o app envia ao OpenSubtitles:</p>
+        <ul>
+            <li>O texto da busca (por exemplo, o nome do filme ou da série, temporada e episódio)</li>
+            <li>Uma impressão digital numérica (hash) calculada a partir do arquivo de vídeo, usada para encontrar legendas sincronizadas com ele. O hash não permite reconstruir o vídeo</li>
+            <li>Os idiomas de legenda preferidos</li>
+            <li>Sua chave de API e, se você informou, o usuário e a senha da sua conta, para autenticação</li>
+        </ul>
+        <p>O OpenSubtitles também recebe dados técnicos inerentes a qualquer conexão de internet, como o endereço IP. O tratamento desses dados pelo OpenSubtitles segue a política de privacidade do próprio serviço.</p>
+        <p>Se você não configurar o OpenSubtitles, o app não se conecta à internet para nenhuma outra finalidade.</p>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+        <h2><span class="num">3</span> Armazenamento de dados</h2>
+        <p>Todas as informações gerenciadas pelo aplicativo são armazenadas <strong>exclusivamente no dispositivo do usuário</strong>, na área privada do app (SharedPreferences e arquivos internos do Android). Nenhum dado de uso, credencial, preferência ou progresso é enviado ou mantido em servidores próprios da <strong>FsB</strong>.</p>
+        <p>Isso inclui:</p>
+        <ul>
+            <li>Credenciais do OpenSubtitles (chave de API, usuário e senha)</li>
+            <li>Posição de reprodução e escolhas de áudio e legenda de cada vídeo</li>
+            <li>Legendas baixadas e importadas</li>
+            <li>Configurações do player, da lista de vídeos e das legendas</li>
+        </ul>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+        <h2><span class="num">4</span> Compartilhamento de informações</h2>
+        <p>O <strong>Player CC</strong> <strong>não vende nem compartilha dados pessoais com terceiros</strong>, exceto nas seguintes situações:</p>
+        <ul>
+            <li><strong>OpenSubtitles:</strong> quando você busca ou baixa legendas online, conforme descrito na Seção 2</li>
+            <li><strong>Compartilhamento iniciado por você:</strong> ao tocar em "Compartilhar", o app envia apenas um texto com o link do aplicativo para o app que você escolher</li>
+            <li><strong>Obrigação legal:</strong> mediante ordem judicial ou requisição de autoridade competente</li>
+        </ul>
+    </section>
+
+    <!-- 5 -->
+    <section id="s5">
+        <h2><span class="num">5</span> Permissões do aplicativo</h2>
+        <p>Cada permissão é usada apenas para a finalidade descrita abaixo:</p>
+        <ul>
+            <li><strong>Acesso à Internet e ao estado da rede:</strong> busca e download de legendas no OpenSubtitles</li>
+            <li><strong>READ_MEDIA_VIDEO (Android 13+) / armazenamento (Android 12 ou anterior):</strong> listar e reproduzir os vídeos do aparelho</li>
+            <li><strong>Acesso a todos os arquivos (opcional):</strong> encontrar vídeos em qualquer pasta e carregar arquivos de legenda que estejam ao lado dos vídeos</li>
+            <li><strong>Vibração:</strong> resposta tátil nos gestos do player</li>
+        </ul>
+        <p>O aplicativo <strong>não envia, copia ou faz upload</strong> de arquivos de vídeo do dispositivo para servidores externos. Todo acesso a arquivos locais é estritamente local.</p>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+        <h2><span class="num">6</span> Segurança</h2>
+        <p>Como os dados do app ficam exclusivamente no dispositivo, protegidos pelo isolamento (sandbox) do Android, a segurança depende em grande parte das medidas adotadas por você:</p>
+        <ul>
+            <li>Manter bloqueio de tela ativo no dispositivo</li>
+            <li>Manter o sistema operacional Android atualizado</li>
+            <li>Não compartilhar o dispositivo com pessoas não autorizadas</li>
+            <li>Usar uma senha exclusiva na sua conta do OpenSubtitles</li>
+        </ul>
+        <p>A comunicação com o OpenSubtitles é feita por conexão criptografada (HTTPS).</p>
+    </section>
+
+    <!-- 7 -->
+    <section id="s7">
+        <h2><span class="num">7</span> Direitos do titular (LGPD)</h2>
+        <p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem os seguintes direitos:</p>
+        <ul>
+            <li><strong>Acesso:</strong> seus dados ficam visíveis no próprio aplicativo (configurações, legendas e progresso)</li>
+            <li><strong>Correção:</strong> alterar suas credenciais e preferências a qualquer momento nas configurações</li>
+            <li><strong>Exclusão:</strong> remover todos os dados locais em Configurações do Android → Apps → Player CC → Armazenamento → Limpar dados, ou desinstalando o aplicativo</li>
+            <li><strong>Revogação de consentimento:</strong> revogar permissões nas configurações do Android e apagar as credenciais do OpenSubtitles nas configurações do app</li>
+        </ul>
+        <p>Como a <strong>FsB</strong> não mantém dados seus em servidores próprios, esses direitos podem ser exercidos diretamente no aparelho. Para dados mantidos pelo OpenSubtitles, procure o próprio serviço. Dúvidas podem ser enviadas pelo e-mail da Seção 12; responderemos em até 15 dias.</p>
+    </section>
+
+    <!-- 8 -->
+    <section id="s8">
+        <h2><span class="num">8</span> Retenção e exclusão de dados</h2>
+        <p>Os dados permanecem armazenados localmente enquanto o aplicativo estiver instalado. A limpeza dos dados do app ou a sua desinstalação remove permanentemente todas as informações mantidas por ele, incluindo legendas baixadas.</p>
+        <p>Dados em posse do OpenSubtitles seguem as políticas de retenção próprias desse serviço.</p>
+    </section>
+
+    <!-- 9 -->
+    <section id="s9">
+        <h2><span class="num">9</span> Privacidade de crianças</h2>
+        <p>O <strong>Player CC</strong> não é direcionado a menores de 13 anos e não coleta intencionalmente dados pessoais de crianças. O app não possui cadastro nem recursos sociais.</p>
+    </section>
+
+    <!-- 10 -->
+    <section id="s10">
+        <h2><span class="num">10</span> Transferência internacional</h2>
+        <p>Seus dados locais não saem do dispositivo. Contudo, ao usar a busca de legendas online, as informações descritas na Seção 2 são processadas pelos servidores do OpenSubtitles, que podem estar localizados fora do Brasil.</p>
+    </section>
+
+    <!-- 11 -->
+    <section id="s11">
+        <h2><span class="num">11</span> Alterações nesta política</h2>
+        <p>Esta política pode ser atualizada periodicamente. Alterações relevantes serão comunicadas com uma nova data de publicação no topo do documento. Recomendamos a revisão periódica desta página. O uso continuado do aplicativo após alterações implica concordância com a nova versão da política.</p>
+    </section>
+
+    <!-- 12 -->
+    <section id="s12">
+        <h2><span class="num">12</span> Contato</h2>
+        <p>Dúvidas, solicitações ou notificações sobre privacidade e proteção de dados devem ser enviadas para:</p>
+        <p style="font-size:1.05rem;margin-top:8px;">
+            <strong>E-mail:</strong> <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a>
+        </p>
+        <p style="margin-top:8px;">Todas as comunicações serão respondidas em até 15 dias úteis.</p>
+    </section>
+</div>
+
+<div class="footer">
+    <p><strong>Player CC</strong> &copy; 2026 — <strong>FsB</strong> &middot; <a href="playercc_tm.html">Termos de Uso</a></p>
+</div>
+
+</body>
+</html>
