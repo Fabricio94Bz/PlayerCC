@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidade — Player CC</title>
+    <title>Política de Privacidade — Player X</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
             --text: #1a1d28;
             --text-secondary: #5a5f72;
             --border: #e3e6f0;
-            --accent: #e6be22;          /* amarelo do Player CC */
+            --accent: #e6be22;          /* amarelo do Player X */
             --accent-text: #8a6d00;     /* amarelo escuro, legível sobre branco */
             --muted: #f0f2f7;
             --shadow-sm: 0 1px 2px rgba(0,0,0,.04);
@@ -187,173 +187,69 @@
 
 <div class="header">
     <h1>Política de Privacidade</h1>
-    <span class="badge"><strong>Player CC</strong></span>
-    <p class="update">Última atualização: 11 de dezembro de 2026</p>
+    <span class="badge"><strong>Player X</strong></span>
+    <p class="update">Última atualização: 17 de dezembro de 2026</p>
     <p class="update"><a href="playercc_pp_en.html" style="color:#ffe28a;">English version</a></p>
 </div>
 
 <div class="container">
 
+    <p>Esta política explica como a Fsb, desenvolvedora do Player X, trata dados ao reproduzir vídeos, músicas e rádios, buscar legendas e usar os demais recursos do aplicativo.</p>
+
     <nav class="toc">
         <h2>Índice</h2>
         <ol>
-            <li><a href="#s1">Informações tratadas</a></li>
-            <li><a href="#s2">Legendas online (OpenSubtitles)</a></li>
-            <li><a href="#s3">Armazenamento de dados</a></li>
-            <li><a href="#s4">Compartilhamento</a></li>
-            <li><a href="#s5">Permissões do aplicativo</a></li>
-            <li><a href="#s6">Segurança</a></li>
-            <li><a href="#s7">Direitos do titular (LGPD)</a></li>
-            <li><a href="#s8">Retenção e exclusão</a></li>
-            <li><a href="#s9">Privacidade de crianças</a></li>
-            <li><a href="#s10">Transferência internacional</a></li>
-            <li><a href="#s11">Alterações nesta política</a></li>
-            <li><a href="#s12">Contato</a></li>
+            <li><a href="#s1">Biblioteca e reprodução</a></li>
+            <li><a href="#s2">Permissões e controles do Android</a></li>
+            <li><a href="#s3">Rádios, capas e catálogo</a></li>
+            <li><a href="#s4">Legendas online</a></li>
+            <li><a href="#s5">Serviços externos e compartilhamento</a></li>
+            <li><a href="#s6">Conservação e exclusão</a></li>
+            <li><a href="#s7">Seus direitos e contato</a></li>
         </ol>
     </nav>
 
-    <!-- 1 -->
     <section id="s1">
-        <h2><span class="num">1</span> Informações tratadas</h2>
-
-        <p>O <strong>Player CC</strong> é um reprodutor de vídeos locais. Ele <strong>não exige cadastro</strong>, <strong>não exibe anúncios</strong> e <strong>não usa ferramentas de análise ou rastreamento</strong>.</p>
-
-        <p><strong>Fornecidas ativamente por você (opcional):</strong></p>
-        <ul>
-            <li>Chave de API, usuário e senha da sua conta no OpenSubtitles, apenas se você quiser buscar e baixar legendas online</li>
-            <li>Termos digitados na busca de legendas</li>
-            <li>Arquivos de legenda e fontes que você importa para o app</li>
-        </ul>
-
-        <p><strong>Geradas pelo uso do app, no próprio aparelho:</strong></p>
-        <ul>
-            <li>Posição de reprodução (onde você parou em cada vídeo)</li>
-            <li>Escolhas por vídeo: faixa de áudio, legenda principal e segundo idioma, atraso e velocidade da legenda</li>
-            <li>Legendas baixadas do OpenSubtitles</li>
-            <li>Preferências do player, da lista de vídeos e da aparência das legendas</li>
-            <li>Miniaturas dos vídeos, para carregamento rápido da lista</li>
-        </ul>
-
-        <div class="highlight-box">
-            <strong>Importante:</strong> o <strong>Player CC</strong> não envia, copia nem faz upload dos seus vídeos. Toda a leitura de arquivos acontece somente no seu aparelho.
-        </div>
+        <h2><span class="num">1</span> Biblioteca e reprodução</h2>
+        <p>O Player X lê os arquivos e as pastas que você autoriza para organizar sua biblioteca e reproduzir mídia. Pode usar nomes, localização dos arquivos no aparelho, duração, capas, metadados e legendas. A reprodução de um arquivo local não exige o envio desse arquivo à Fsb.</p>
+        <p>O app guarda no dispositivo preferências, histórico, posição de reprodução, favoritos, playlists, rádios adicionadas e dados do temporizador. Isso permite retomar um item e manter suas escolhas. O equalizador analisa o áudio reproduzido e as ondas usam as cores da capa, no próprio aparelho.</p>
     </section>
 
-    <!-- 2 -->
     <section id="s2">
-        <h2><span class="num">2</span> Legendas online (OpenSubtitles)</h2>
-        <p>A busca de legendas online é feita pelo serviço <strong>OpenSubtitles</strong> (opensubtitles.com) e só acontece quando você a utiliza. Nesse momento, o app envia ao OpenSubtitles:</p>
-        <ul>
-            <li>O texto da busca (por exemplo, o nome do filme ou da série, temporada e episódio)</li>
-            <li>Uma impressão digital numérica (hash) calculada a partir do arquivo de vídeo, usada para encontrar legendas sincronizadas com ele. O hash não permite reconstruir o vídeo</li>
-            <li>Os idiomas de legenda preferidos</li>
-            <li>Sua chave de API e, se você informou, o usuário e a senha da sua conta, para autenticação</li>
-        </ul>
-        <p>O OpenSubtitles também recebe dados técnicos inerentes a qualquer conexão de internet, como o endereço IP. O tratamento desses dados pelo OpenSubtitles segue a política de privacidade do próprio serviço.</p>
-        <p>Se você não configurar o OpenSubtitles, o app não se conecta à internet para nenhuma outra finalidade.</p>
+        <h2><span class="num">2</span> Permissões e controles do Android</h2>
+        <p>O acesso a vídeos, áudios e pastas permite encontrar arquivos e legendas. Algumas versões podem solicitar acesso mais amplo ao armazenamento para localizar legendas externas. Você pode alterar permissões nos ajustes do Android. Se negar um acesso, os recursos que dependem dele podem ficar indisponíveis.</p>
+        <p>A pesquisa por voz usa o serviço de reconhecimento de fala escolhido no Android. Ele pode pedir acesso ao microfone e processar sua voz em servidores próprios. O Player X recebe o texto reconhecido para pesquisar. A reprodução em segundo plano pode exibir títulos, capas e controles nas notificações e na tela bloqueada.</p>
     </section>
 
-    <!-- 3 -->
     <section id="s3">
-        <h2><span class="num">3</span> Armazenamento de dados</h2>
-        <p>Todas as informações gerenciadas pelo aplicativo são armazenadas <strong>exclusivamente no dispositivo do usuário</strong>, na área privada do app (SharedPreferences e arquivos internos do Android). Nenhum dado de uso, credencial, preferência ou progresso é enviado ou mantido em servidores próprios da <strong>FsB</strong>.</p>
-        <p>Isso inclui:</p>
-        <ul>
-            <li>Credenciais do OpenSubtitles (chave de API, usuário e senha)</li>
-            <li>Posição de reprodução e escolhas de áudio e legenda de cada vídeo</li>
-            <li>Legendas baixadas e importadas</li>
-            <li>Configurações do player, da lista de vídeos e das legendas</li>
-        </ul>
+        <h2><span class="num">3</span> Rádios, capas e catálogo</h2>
+        <p>O app pode consultar o GitHub automaticamente para atualizar o catálogo. Ao carregar imagens ou ouvir uma rádio, conecta-se também aos servidores das imagens, da emissora ou do endereço que você adicionou. Esses serviços podem receber o endereço IP, a data e a hora, informações técnicas da conexão e o recurso solicitado. Catálogos restritos podem exigir uma credencial de acesso configurada no dispositivo.</p>
     </section>
 
-    <!-- 4 -->
     <section id="s4">
-        <h2><span class="num">4</span> Compartilhamento de informações</h2>
-        <p>O <strong>Player CC</strong> <strong>não vende nem compartilha dados pessoais com terceiros</strong>, exceto nas seguintes situações:</p>
-        <ul>
-            <li><strong>OpenSubtitles:</strong> quando você busca ou baixa legendas online, conforme descrito na Seção 2</li>
-            <li><strong>Compartilhamento iniciado por você:</strong> ao tocar em "Compartilhar", o app envia apenas um texto com o link do aplicativo para o app que você escolher</li>
-            <li><strong>Obrigação legal:</strong> mediante ordem judicial ou requisição de autoridade competente</li>
-        </ul>
+        <h2><span class="num">4</span> Legendas online</h2>
+        <p>Ao procurar legendas, o Player X pode enviar ao OpenSubtitles o título, idioma, temporada, episódio ou um identificador calculado a partir do arquivo de vídeo (hash). Para entrar e baixar legendas, o app pode guardar no aparelho e enviar ao serviço seu nome de usuário, senha, chave de API e dados de sessão. Não é necessário criar uma conta da Fsb para reproduzir mídia local.</p>
     </section>
 
-    <!-- 5 -->
     <section id="s5">
-        <h2><span class="num">5</span> Permissões do aplicativo</h2>
-        <p>Cada permissão é usada apenas para a finalidade descrita abaixo:</p>
-        <ul>
-            <li><strong>Acesso à Internet e ao estado da rede:</strong> busca e download de legendas no OpenSubtitles</li>
-            <li><strong>READ_MEDIA_VIDEO (Android 13+) / armazenamento (Android 12 ou anterior):</strong> listar e reproduzir os vídeos do aparelho</li>
-            <li><strong>Acesso a pastas escolhidas por você (opcional):</strong> pelo seletor de pastas do próprio Android, você libera apenas as pastas onde ficam seus vídeos. O app lê somente essas pastas, para encontrar arquivos de legenda com o mesmo nome do vídeo e buscar vídeos novos. Você pode remover o acesso a qualquer momento em Configurações → Lista de vídeos → Pastas dos vídeos. O Player CC não pede acesso a todos os arquivos do aparelho.</li>
-            <li><strong>Vibração:</strong> resposta tátil nos gestos do player</li>
-        </ul>
-        <p>O aplicativo <strong>não envia, copia ou faz upload</strong> de arquivos de vídeo do dispositivo para servidores externos. Todo acesso a arquivos locais é estritamente local.</p>
+        <h2><span class="num">5</span> Serviços externos e compartilhamento</h2>
+        <p>Os provedores externos seguem suas próprias políticas, podem operar em outros países e definir prazos próprios de retenção. Algumas rádios usam conexões HTTP sem criptografia. Ao compartilhar um item, você escolhe o aplicativo de destino, que recebe o conteúdo indicado na tela de compartilhamento.</p>
     </section>
 
-    <!-- 6 -->
     <section id="s6">
-        <h2><span class="num">6</span> Segurança</h2>
-        <p>Como os dados do app ficam exclusivamente no dispositivo, protegidos pelo isolamento (sandbox) do Android, a segurança depende em grande parte das medidas adotadas por você:</p>
-        <ul>
-            <li>Manter bloqueio de tela ativo no dispositivo</li>
-            <li>Manter o sistema operacional Android atualizado</li>
-            <li>Não compartilhar o dispositivo com pessoas não autorizadas</li>
-            <li>Usar uma senha exclusiva na sua conta do OpenSubtitles</li>
-        </ul>
-        <p>A comunicação com o OpenSubtitles é feita por conexão criptografada (HTTPS).</p>
+        <h2><span class="num">6</span> Conservação e exclusão</h2>
+        <p>Os dados locais podem permanecer até você substituí-los, removê-los ou limpar o armazenamento do Player X nas configurações do Android. Limpar os dados do app apaga também preferências e acessos salvos. Arquivos em pastas compartilhadas, como legendas baixadas, podem exigir exclusão separada. O Android pode restaurar dados elegíveis de backups. Para apagar informações mantidas por um serviço externo, procure o próprio serviço.</p>
+        <p>Se você escrever à Fsb, seu endereço de e-mail e o conteúdo da mensagem serão usados para tratar a solicitação e mantidos pelo tempo necessário para respondê-la e cumprir obrigações legais. Não envie senhas nem chaves de acesso.</p>
     </section>
 
-    <!-- 7 -->
     <section id="s7">
-        <h2><span class="num">7</span> Direitos do titular (LGPD)</h2>
-        <p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem os seguintes direitos:</p>
-        <ul>
-            <li><strong>Acesso:</strong> seus dados ficam visíveis no próprio aplicativo (configurações, legendas e progresso)</li>
-            <li><strong>Correção:</strong> alterar suas credenciais e preferências a qualquer momento nas configurações</li>
-            <li><strong>Exclusão:</strong> remover todos os dados locais em Configurações do Android → Apps → Player CC → Armazenamento → Limpar dados, ou desinstalando o aplicativo</li>
-            <li><strong>Revogação de consentimento:</strong> revogar permissões nas configurações do Android e apagar as credenciais do OpenSubtitles nas configurações do app</li>
-        </ul>
-        <p>Como a <strong>FsB</strong> não mantém dados seus em servidores próprios, esses direitos podem ser exercidos diretamente no aparelho. Para dados mantidos pelo OpenSubtitles, procure o próprio serviço. Dúvidas podem ser enviadas pelo e-mail da Seção 12; responderemos em até 15 dias.</p>
-    </section>
-
-    <!-- 8 -->
-    <section id="s8">
-        <h2><span class="num">8</span> Retenção e exclusão de dados</h2>
-        <p>Os dados permanecem armazenados localmente enquanto o aplicativo estiver instalado. A limpeza dos dados do app ou a sua desinstalação remove permanentemente todas as informações mantidas por ele, incluindo legendas baixadas.</p>
-        <p>Dados em posse do OpenSubtitles seguem as políticas de retenção próprias desse serviço.</p>
-    </section>
-
-    <!-- 9 -->
-    <section id="s9">
-        <h2><span class="num">9</span> Privacidade de crianças</h2>
-        <p>O <strong>Player CC</strong> não é direcionado a menores de 13 anos e não coleta intencionalmente dados pessoais de crianças. O app não possui cadastro nem recursos sociais.</p>
-    </section>
-
-    <!-- 10 -->
-    <section id="s10">
-        <h2><span class="num">10</span> Transferência internacional</h2>
-        <p>Seus dados locais não saem do dispositivo. Contudo, ao usar a busca de legendas online, as informações descritas na Seção 2 são processadas pelos servidores do OpenSubtitles, que podem estar localizados fora do Brasil.</p>
-    </section>
-
-    <!-- 11 -->
-    <section id="s11">
-        <h2><span class="num">11</span> Alterações nesta política</h2>
-        <p>Esta política pode ser atualizada periodicamente. Alterações relevantes serão comunicadas com uma nova data de publicação no topo do documento. Recomendamos a revisão periódica desta página. O uso continuado do aplicativo após alterações implica concordância com a nova versão da política.</p>
-    </section>
-
-    <!-- 12 -->
-    <section id="s12">
-        <h2><span class="num">12</span> Contato</h2>
-        <p>Dúvidas, solicitações ou notificações sobre privacidade e proteção de dados devem ser enviadas para:</p>
-        <p style="font-size:1.05rem;margin-top:8px;">
-            <strong>E-mail:</strong> <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a>
-        </p>
-        <p style="margin-top:8px;">Todas as comunicações serão respondidas em até 15 dias úteis.</p>
+        <h2><span class="num">7</span> Seus direitos e contato</h2>
+        <p>Você pode pedir à Fsb informações sobre o uso e o compartilhamento de dados pessoais, confirmação de tratamento, acesso, correção ou exclusão, além de revogar consentimentos quando aplicável. Para exercer seus direitos ou esclarecer dúvidas, escreva para <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a>. No Brasil, você também pode recorrer à ANPD.</p>
     </section>
 </div>
 
 <div class="footer">
-    <p><strong>Player CC</strong> &copy; 2026 — <strong>FsB</strong> &middot; <a href="playercc_tm.html">Termos de Uso</a></p>
+    <p><strong>Player X</strong> &copy; 2026 — <strong>Fsb</strong> &middot; <a href="playercc_tm.html">Termos de Uso</a></p>
 </div>
 
 </body>
